@@ -1,3 +1,4 @@
 composer.phar
 /vendor/
-/speedrun-code-smell/vendor/
+/speedrun-code-smell/solved/vendor/
+/speedrun-code-smell/solved/.phpunit.result.cache

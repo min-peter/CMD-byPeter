@@ -1,0 +1,12 @@
+{
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "classmap": ["src/"],
+        "files": ["src/UserRegistration.php"]
+    },
+    "scripts": {
+        "test": "./vendor/bin/phpunit"
+    }
+}
